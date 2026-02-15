@@ -1,0 +1,26 @@
+{
+  "version": "algdbcz6",
+  "output_root": "runs/",
+  "data": {
+    "config_name": "config_run4",
+    "seed": 42
+  },
+  "cme_reconstruction": {
+    "train": {
+      "reliable_mask_regions": [
+        [200,420,200,420]
+      ],
+      "embed_dim": 32,
+      "num_hyperedges": 7,
+      "num_layers": 2,
+      "epochs": 666,
+      "lr": 1e-7,
+      "pval_threshold": 1e-8,
+      "lambda_entropy": 0,
+      "lambda_ortho": 0,
+      "lambda_pairwise": 0,
+      "log_every": 20
+    }
+  },
+  "device": "cuda"
+}
